@@ -1,32 +1,30 @@
 
-# Library Management System – MySQL
+# Library Management System
 
-## Project Overview
-A database management project developed using MySQL to manage library books, student information, and book issuing records.
+## Project Description
+This project is developed using MySQL to manage a library database.
 
-## Technologies Used
-- MySQL
-- MySQL Workbench
-- SQL
+## Database Name
+library_management
 
-## Database Tables
-- Books
-- Students
-- Issued Books
+## Tables
+- books
+- students
+- issued_books
 
-## Key Concepts
+## Concepts Used
+- CREATE DATABASE
 - CREATE TABLE
-- INSERT INTO
+- INSERT
 - SELECT
+- WHERE
 - JOIN
 - GROUP BY
 - Aggregate Functions
-- Primary Keys and Foreign Keys
 
-## Project Objective
-To organize library information efficiently and practise relational database management and SQL querying.
+## Tools Used
+- MySQL
+- MySQL Workbench
 
-## Author
-Kolli Srinivas
-
-Aspiring Data Analyst | Excel | SQL | Python | Power BI
+## Project Purpose
+To manage library books, student details, and book issuing records using SQL.
